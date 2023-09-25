@@ -1,0 +1,14 @@
+Online resources
+https://developer.mozilla.org/en-US/docs/Web/API/Headers/get
+https://axios-http.com/docs/intro
+https://www.w3schools.com/js/js_api_geolocation.asp
+https://www.w3schools.com/js/tryit.asp?filename=tryjs_api_geolocation_watchposition
+https://www.epochconverter.com/programming/#javascript
+
+APIs
+https://songof.day/docs
+https://openweathermap.org/
+
+Work Log
+9/24: Did research on how to call to an API. I originally tried using the fetch function, but then found another resource explaining the getJSON function, which proved to be a lot easier for what this lab entailed.
+9/25: I did CSS styling for my weather app and further modified my javascript fyle. Then, I researched another API and decided on a spotify music of the day API. This was much easier since I already understood APIs from the weather app. I then finalized my CSS and created my readme. Validated HTML, CSS, and JavaScript (my JavaScript has the error "jquery not defined" but I am assuming it is ok since jquery is defined in my HTML, however validating them individually does not account for my HTML). Lastly, I pushed my code to github and launched it to my azure server
