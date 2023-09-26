@@ -1,4 +1,4 @@
-//defines '$'
+// defines '$'
 jQuery(($) => {
   // "$.getJSON" allows us to access the json that the API returns through using variable "data"
   $.getJSON('https://api.openweathermap.org/data/2.5/weather?q=troy&appid=bae3ad30f731357015517b95df6647b7', (data) => {
@@ -11,8 +11,8 @@ jQuery(($) => {
     // put the png into readable terms for html (so that it prints an image)
     out += `<img src ="https://openweathermap.org/img/wn/${data.weather[0].icon}.png">`;
 
-    out += `<h4> ${data.weather[0].description} </h4>`;
-    out += `<h3> ${'Longitude:'}${data.coord.lon} <br> Latitude: ${data.coord.lat} <br>`;
+    out += `<h4> ${Math.floor((data.main.temp * 9) / 5 - 459.67)} &#8457; <br> ${data.weather[0].description} </h4>`;
+    out += `<h3> ${'Coordinates: '}${data.coord.lon}, ${data.coord.lat} <br>`;
     out += `Sunrise: ${sunrise.getHours()}:${sunrise.getMinutes()}:${sunrise.getSeconds()} AM <br>`;
     out += `Sunset: ${sunset.getHours() - 12}:${sunset.getMinutes()}:${sunset.getSeconds()} PM`;
     out += `<br> ${' Humidity: '}${data.main.humidity} </h3>`;
