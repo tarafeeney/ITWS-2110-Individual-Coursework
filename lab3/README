@@ -4,6 +4,7 @@ https://axios-http.com/docs/intro
 https://www.w3schools.com/js/js_api_geolocation.asp
 https://www.w3schools.com/js/tryit.asp?filename=tryjs_api_geolocation_watchposition
 https://www.epochconverter.com/programming/#javascript
+https://www.toptal.com/designers/htmlarrows/symbols/degree-fahrenheit/
 
 APIs
 https://songof.day/docs
@@ -15,6 +16,6 @@ Work Log
 9/26: I messaged Dr. Callahan and he assisted me in pushing my code to my azure server; I had to delete my git folder and then clone my repository in order to make it work.
 
 Creativity:
-I did CSS styling, including creating rounded borders (using border-radius), which was something new for me. I did pastels, which looks very ascetically pleasing. One of my favorite pieces of code was my sunrise/sunset javascript, as I used the javascript "Date" object to translate the epoch values that the api gave me into actual human-readable times.
+I did CSS styling, including creating rounded borders (using border-radius), which was something new for me. I did pastels, which looks very ascetically pleasing. One of my favorite pieces of code was my sunrise/sunset javascript, as I used the javascript "Date" object to translate the epoch values that the api gave me into actual human-readable times. As well, I added in the html code for the 'degrees fahrenheit' symbol which I thought was cool.
 
 NOTE TO TA: My javascript uses JQuery, which is linked in my html, but when validating javascript alone, it does not account for that.
