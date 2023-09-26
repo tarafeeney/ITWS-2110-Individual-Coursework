@@ -11,4 +11,10 @@ https://openweathermap.org/
 
 Work Log
 9/24: Did research on how to call to an API. I originally tried using the fetch function, but then found another resource explaining the getJSON function, which proved to be a lot easier for what this lab entailed.
-9/25: I did CSS styling for my weather app and further modified my javascript fyle. Then, I researched another API and decided on a spotify music of the day API. This was much easier since I already understood APIs from the weather app. I then finalized my CSS and created my readme. Validated HTML, CSS, and JavaScript (my JavaScript has the error "jquery not defined" but I am assuming it is ok since jquery is defined in my HTML, however validating them individually does not account for my HTML). Lastly, I pushed my code to github and launched it to my azure server
+9/25: I did CSS styling for my weather app and further modified my javascript file. Then, I researched another API and decided on a spotify music of the day API. This was much easier since I already understood APIs from the weather app. I then finalized my CSS and created my readme. Validated HTML, CSS, and JavaScript (my JavaScript has the error "jquery not defined" but I am assuming it is ok since jquery is defined in my HTML, however validating them individually does not account for my HTML). I had problems pushing my code to the azure server.
+9/26: I messaged Dr. Callahan and he assisted me in pushing my code to my azure server; I had to delete my git folder and then clone my repository in order to make it work.
+
+Creativity:
+I did CSS styling, including creating rounded borders (using border-radius), which was something new for me. I did pastels, which looks very ascetically pleasing. One of my favorite pieces of code was my sunrise/sunset javascript, as I used the javascript "Date" object to translate the epoch values that the api gave me into actual human-readable times.
+
+NOTE TO TA: My javascript uses JQuery, which is linked in my html, but when validating javascript alone, it does not account for that.
