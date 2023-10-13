@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Your Page Title</title>
+        <meta name="description" content="A brief description of your web page">
+        <link rel="stylesheet" href="limitations.css">
+    </head>
+    <body>
+
+        <p>Tara Feeney<br> Dr. Callahan <br>ITWS 2110 <br>13 October 2023 </p>
+        <h1>Limitations of Generative AI</h1>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;With the recent rise in popularity of ChatGPT, people have really only focused on the benefits of it, specifically with code.
+            Chat has the capability of writing code for the user, which makes cheating easy and the lack of a reliable AI checker makes it difficult to catch.
+            Alongside all of this, ChatGPT and other AIs have their faults.  
+        </p>
+
+        <p> &nbsp;&nbsp;&nbsp;&nbsp; Despite Artificial Intelligence being the closest replication of the human thought process thus far, it is far from being perfect. 
+            AI reads in code written by humans, which allows it to write its own code, which means it also reads in human's mistakes and/or poor coding practices.
+            This relates the the situation where people tried to "gaslight" ChatGPT into thinking things like 2+2=5, which is why doing math with ChatGPT is nearly unusable.
+             Current AI scanners try to detect AI by looking for similarities and patterns in code, which has proven to be rather successful. However, it is possible for it
+        to mistaken a human's writing style for AI if they write very structured. As well, it is easy to make the checker not catch AI generated code by modifying it a little hence
+        changing the pattern.
+    </p>
+
+    <p> &nbsp;&nbsp;&nbsp;&nbsp; With this being one of only a handful of times I have used ChatGPT, I stuggled in prompting it to do what I want.
+        When creating this website, I gave Chat the freedom to do whatever it wanted as long as it make sense with prompts like "add css to make the toggle buttons look like you are supposed to press on them... add a + symbol."
+        With these instructions, Chat made a slightly shaded box with a plus symbol that stood out as something I should click. However, when I was trying to make my faculty page, I really struggled.
+        Adding the pictures was easy, adding a caption with the Professor's name was slightly harder, but it all crashed and burned when I tried to make toggle "learn more" boxes.
+        The spacing became all messed up and when I prompted chat to fix this, it only messed it up further. I ended up changing my plan of action and instead asking chat to put the photo to the left and the information on the right.
+        Since it had access to previous prompts, it tried to put the "learn more" button on the left side, in which case I had to tell it to scrap that idea. As well, chat did not know what the information was about the professors, as it was on a seperate page,
+        so I had to manually prompt Chat with all of that which took a long time. Sure, if I was not using Chat I would have had to write it anyways, but chat did not ease that process. 
+
+
+        </p>
+
+        <p> &nbsp;&nbsp;&nbsp;&nbsp;
+            To conclude, ChatGPT, although a great advancement in technology, is still flawed. Along with not fully encompassing the human psyche, 
+            it commonly will not understand what you mean when you prompt it. For some pieces of this website, it would have been easier for me to write the code as opposed
+            to chat because of how many times I had to prompt it to get it to work the way I wanted. Even with new upgrades, Chat might always have this problem since in the end, it is just a machine and cannot understand human thoughts.
+            </p>
+
+
+
+    </body>
+
+</html>
