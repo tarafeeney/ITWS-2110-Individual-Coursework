@@ -1,0 +1,844 @@
+Work log:
+
+10/3: Worked on code in class, was able to edit chat GPT generated code, which made it easy to fix small errors as opposed to asking chat to modify it
+
+10/12: Asked chat questions, posted the responses into my code. If I didn't like the resoponse, I would either ask chat a different way or ask them to change the code they outputted in a very specific way. I finished my code this day.
+
+10/13 (morning): Copy and pasted my questions I asked to chat into my ReadMe and wrote my Limitations write-up.
+
+
+ChatGPT prompts:
+User
+center my text
+get rid of the dots in the li element
+ <a href="https://discord.gg/HRYuxjAtft">Join the ITWS Discord Server</a> make this a h3
+    <li><a href="#itws">ITWS</a></li>
+                <li><a href="#prospective">Prospective Students</a></li>
+                <li><a href="#interview">Interview</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#graduates">Graduates</a></li>
+                <li><a href="#degrees">Degrees</a></li>
+                <li><a href="#contact">Contact</a></li>
+                add new list items Programs and Faculty
+                
+make programs and faculty link to html pages named program.html and faculty.html
+make original html for program.html
+add h1 Programs
+
+add h2 Information Technology for a rapidly changing world.
+add h3 ITWS balances the study of management strategies and technology leadership with advanced course work in IT.
+add h2 Undergraduate Programs and h3 B.S. in Information Technology and Web Science with p Prepares students to solve applied real-world problems and explore the World Wide Web and other IT technologies from the algorithmic, engineering, and social perspective.
+add h2 Graduate Programs and h3 M.S. in Information Technology and p Maximize curriculum flexibility to adapt your program to your ambitions and goals as well as to your educational and professional backgrounds.
+link feenet.css
+
+make the footer the same as feenet.html's footer
+under p Prepares students to solve applied real-world problems and explore the World Wide Web and other IT technologies from the algorithmic, engineering, and social perspective.
+put in a p In a world in which information technology affects virtually everything we do, there is a demand for an academic program that offers students the deepest understanding of the Web.  As an ITWS student, you will investigate issues related to security, trust, privacy, content value, and the development of the Web in the future.
+
+You will take a core set of courses on Web and IT development and management, along with courses in your focus track, selected from more than 20 options, including arts, engineering, management, communications, artificial intelligence, Web systems, and medicine. 
+and then a h3 Curriculum
+and then a p Completion of the B.S. in Information Technology and Web Science requires a total of 128 - 130 credit hours: 
+add in a bold p ITWS Core Requirements (24 - 26 credits)
+add in a p The ITWS core requirements establish a solid foundation for applying ITWS to any discipline.
+add in a bold p Focus Track Requirement (44 credits)
+add in a p The required focus track provides an opportunity for in-depth study of an ITWS application area. Focus track options include arts, communication and networks, law, management information systems, medicine, psychology, and numerous others. In consultation with a faculty adviser, students may also design their own focus track through the selection of courses that match their individual interests.
+add in a bold p Rensselaer Degree Requirements (60 credits)
+add in a p The Rensselaer requirements ensure the degree’s breadth and its consistency with long-established Rensselaer traditions.
+
+make a dropdown menu that when clicked, will show the information
+make 5 dropdown menus with names Program Outcome, ITWS Core Requirements (24 - 26 Credits), Focus Track Requirement (44 Credits), Rensselaer Degree Requirements (60 Credits), and Arch
+write these in html and give me css code
+For Program Outcome, put this:
+Students who successfully complete this program will be able to demonstrate:
+and then make the list:
+
+Skill in core information technology and web science development methods
+Foundation skill and knowledge in engineering and/or computer science core
+Knowledge of the management concerns for the effective use of (especially web) technology
+An ability to be creative and use well-developed problem solving skills
+Communication, leadership skills and ability to work in teams
+Knowledge of the social, legal, and ethical issues in employing technology around the world
+An ability to recognize and respond to human-computer interaction issues to make technology more usable
+Broad knowledge of science, humanities, and/or business topical courses
+Application expertise through completion of a chosen focus track
+An ability to complete the culminating experience designed to prepare graduate for both acceptance into graduate study program and/or direct entry into ITWS career
+
+for ITWS Core Requirements (24 - 26 Credits), make list items:
+Introduction to Information Technology and Web Science - 4 credits
+Web Systems Development - 4 credits
+Database Systems or Data Resource Management (choose 1) - 4 credits
+Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits
+Web Science Systems Development - 4 credits
+Managing IT Resources - 4 credits
+ 
+for Focus Track Requirement (44 Credits), say Along with the 8 required courses (32 credits) for your focus track, you must take the corresponding required technical track courses:
+then make h3 Computer Engineering
+h4 Focus Tracks
+h4 li Civil Engineering
+Computer Hardware
+Computer Networking (hardware focused)
+Mechanical/Aeronautical Engineering
+h4 Courses
+h4  li ECSE-2610 Computer Components and Operations
+ENGR-2350 Embedded Control
+ECSE-2660 Computer Architecture, Networking and Operating Syst 
+h3 Computer Science
+h4 Focus Tracks
+h4 li Cognitive Science
+Computer Networking (software focused)
+Information Security
+Machine and Computational Learning
+h4 Courses
+h4 li CSCI-2200 Foundations of Computer Science
+CSCI-2300 Introduction to Algorithms
+CSCI-2500 Computer Organization
+h3 Information Systems
+h4 Focus Tracks
+h4 li Arts
+Communication
+Economics
+Entrepreneurship
+Finance
+Management Information Systems
+Medicine
+Pre-Law
+Psychology
+STS
+h4 Courses
+h4 li CSCI-2200 Foundation of Computer Science
+CSCI-2500 Computer Organization
+One of the following: MGMT-2100 Managerial Statistics, BIOL-4200 Biostatistics, or CSCI-2300 Introduction to Algorithms
+h3 Web Science
+h4 Focus Tracks 
+h4 li Data Science
+Science Informatics
+Web Technologies
+h4 Courses
+h4 li 
+CSCI-2200 Foundations of Computer Science
+CSCI-2300 Introduction to Algorithms
+CSCI-2500 Computer Organization
+make a button that when clicked, reveals text
+
+
+<div class="dropdown">
+    <label for="program-outcome">Program Outcome:</label>
+    <select id="program-outcome">
+        <option value="Skill in core information technology and web science development methods">Skill in core information technology and web science development methods</option>
+        <option value="Foundation skill and knowledge in engineering and/or computer science core">Foundation skill and knowledge in engineering and/or computer science core</option>
+        <option value="Knowledge of the management concerns for the effective use of (especially web) technology">Knowledge of the management concerns for the effective use of (especially web) technology</option>
+        <option value="An ability to be creative and use well-developed problem solving skills">An ability to be creative and use well-developed problem solving skills</option>
+        <option value="Communication, leadership skills and ability to work in teams">Communication, leadership skills and ability to work in teams</option>
+        <option value="Knowledge of the social, legal, and ethical issues in employing technology around the world">Knowledge of the social, legal, and ethical issues in employing technology around the world</option>
+        <option value="An ability to recognize and respond to human-computer interaction issues to make technology more usable">An ability to recognize and respond to human-computer interaction issues to make technology more usable</option>
+        <option value="Broad knowledge of science, humanities, and/or business topical courses">Broad knowledge of science, humanities, and/or business topical courses</option>
+        <option value="Application expertise through completion of a chosen focus track">Application expertise through completion of a chosen focus track</option>
+        <option value="An ability to complete the culminating experience designed to prepare graduate for both acceptance into graduate study program and/or direct entry into ITWS career">An ability to complete the culminating experience designed to prepare graduate for both acceptance into graduate study program and/or direct entry into ITWS career</option>
+    </select>
+</div>
+<div class="dropdown">
+    <label for="itws-core-requirements">ITWS Core Requirements (24 - 26 Credits):</label>
+    <select id="itws-core-requirements">
+        <option value="Introduction to Information Technology and Web Science - 4 credits">Introduction to Information Technology and Web Science - 4 credits</option>
+        <option value="Web Systems Development - 4 credits">Web Systems Development - 4 credits</option>
+        <option value="Database Systems or Data Resource Management (choose 1) - 4 credits">Database Systems or Data Resource Management (choose 1) - 4 credits</option>
+        <option value="Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits">Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits</option>
+        <option value="Web Science Systems Development - 4 credits">Web Science Systems Development - 4 credits</option>
+        <option value="Managing IT Resources - 4 credits">Managing IT Resources - 4 credits</option>
+    </select>
+</div>
+<div class="dropdown">
+    <label for="focus-track-requirements">Focus Track Requirement (44 Credits):</label>
+    <select id="focus-track-requirements">
+        <option value="Computer Engineering">
+            Computer Engineering
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Civil Engineering</li>
+                <li>Computer Hardware</li>
+                <li>Computer Networking (hardware focused)</li>
+                <li>Mechanical/Aeronautical Engineering</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>ECSE-2610 Computer Components and Operations</li>
+                <li>ENGR-2350 Embedded Control</li>
+                <li>ECSE-2660 Computer Architecture, Networking, and Operating Systems</li>
+            </ul>
+        </option>
+        <option value="Computer Science">
+            Computer Science
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Cognitive Science</li>
+                <li>Computer Networking (software focused)</li>
+                <li>Information Security</li>
+                <li>Machine and Computational Learning</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundations of Computer Science</li>
+                <li>CSCI-2300 Introduction to Algorithms</li>
+                <li>CSCI-2500 Computer Organization</li>
+            </ul>
+        </option>
+        <option value="Information Systems">
+            Information Systems
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Arts</li>
+                <li>Communication</li>
+                <li>Economics</li>
+                <li>Entrepreneurship</li>
+                <li>Finance</li>
+                <li>Management Information Systems</li>
+                <li>Medicine</li>
+                <li>Pre-Law</li>
+                <li>Psychology</li>
+                <li>STS</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundation of Computer Science</li>
+                <li>CSCI-2500 Computer Organization</li>
+                <li>One of the following: MGMT-2100 Managerial Statistics, BIOL-4200 Biostatistics, or CSCI-2300 Introduction to Algorithms</li>
+            </ul>
+        </option>
+        <option value="Web Science">
+            Web Science
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Data Science</li>
+                <li>Science Informatics</li>
+                <li>Web Technologies</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundations of Computer Science</li>
+                <li>CSCI-2300 Introduction to Algorithms</li>
+                <li>CSCI-2500 Computer Organization</li>
+            </ul>
+        </option>
+    </select>
+</div>
+
+
+i accidentlly made these drop down menus, can you instead modify this code so that when you click the label, it reveals all the following information
+
+do the same with this
+<div class="dropdown">
+        <label for="itws-core-requirements">ITWS Core Requirements (24 - 26 Credits):</label>
+        <select id="itws-core-requirements">
+            <option value="Introduction to Information Technology and Web Science - 4 credits">Introduction to Information Technology and Web Science - 4 credits</option>
+            <option value="Web Systems Development - 4 credits">Web Systems Development - 4 credits</option>
+            <option value="Database Systems or Data Resource Management (choose 1) - 4 credits">Database Systems or Data Resource Management (choose 1) - 4 credits</option>
+            <option value="Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits">Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits</option>
+            <option value="Web Science Systems Development - 4 credits">Web Science Systems Development - 4 credits</option>
+            <option value="Managing IT Resources - 4 credits">Managing IT Resources - 4 credits</option>
+        </select>
+    </div>
+
+    lets make a var itwsInfoDiv2 in the toggleITWSInfo
+
+    <div class="dropdown">
+        <label for="program-outcome" onclick="toggleInfo()">Program Outcome:</label>
+        <div id="itws-info" style="display: none;">
+            <p>Skill in core information technology and web science development methods</p>
+            <p>Foundation skill and knowledge in engineering and/or computer science core</p>
+            <p>Knowledge of the management concerns for the effective use of (especially web) technology</p>
+            <p>An ability to be creative and use well-developed problem-solving skills</p>
+            <p>Communication, leadership skills, and ability to work in teams</p>
+            <p>Knowledge of the social, legal, and ethical issues in employing technology around the world</p>
+            <p>An ability to recognize and respond to human-computer interaction issues to make technology more usable</p>
+            <p>Broad knowledge of science, humanities, and/or business topical courses</p>
+            <p>Application expertise through completion of a chosen focus track</p>
+            <p>An ability to complete the culminating experience designed to prepare graduates for both acceptance into a graduate study program and/or direct entry into ITWS career</p>
+    </div> 
+</div>
+<div class="dropdown">
+    <label for="itws-core-requirements" onclick="toggleITWSInfo()">ITWS Core Requirements (24 - 26 Credits):</label>
+    <div id="itws-info-2" style="display: none;">
+        <p>Introduction to Information Technology and Web Science - 4 credits</p>
+        <p>Web Systems Development - 4 credits</p>
+        <p>Database Systems or Data Resource Management (choose 1) - 4 credits</p>
+        <p>Information Technology and Web Science Capstone or Senior Thesis (choose 1) - 4-6 credits</p>
+        <p>Web Science Systems Development - 4 credits</p>
+        <p>Managing IT Resources - 4 credits</p>
+    </div>
+</div> make a toggle that works for both of these
+
+</div>
+<div class="dropdown">
+    <label for="focus-track-requirements">Focus Track Requirement (44 Credits):</label>
+    <select id="focus-track-requirements">
+        <option value="Computer Engineering">
+            Computer Engineering
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Civil Engineering</li>
+                <li>Computer Hardware</li>
+                <li>Computer Networking (hardware focused)</li>
+                <li>Mechanical/Aeronautical Engineering</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>ECSE-2610 Computer Components and Operations</li>
+                <li>ENGR-2350 Embedded Control</li>
+                <li>ECSE-2660 Computer Architecture, Networking, and Operating Systems</li>
+            </ul>
+        </option>
+        <option value="Computer Science">
+            Computer Science
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Cognitive Science</li>
+                <li>Computer Networking (software focused)</li>
+                <li>Information Security</li>
+                <li>Machine and Computational Learning</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundations of Computer Science</li>
+                <li>CSCI-2300 Introduction to Algorithms</li>
+                <li>CSCI-2500 Computer Organization</li>
+            </ul>
+        </option>
+        <option value="Information Systems">
+            Information Systems
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Arts</li>
+                <li>Communication</li>
+                <li>Economics</li>
+                <li>Entrepreneurship</li>
+                <li>Finance</li>
+                <li>Management Information Systems</li>
+                <li>Medicine</li>
+                <li>Pre-Law</li>
+                <li>Psychology</li>
+                <li>STS</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundation of Computer Science</li>
+                <li>CSCI-2500 Computer Organization</li>
+                <li>One of the following: MGMT-2100 Managerial Statistics, BIOL-4200 Biostatistics, or CSCI-2300 Introduction to Algorithms</li>
+            </ul>
+        </option>
+        <option value="Web Science">
+            Web Science
+            <h4>Focus Tracks</h4>
+            <ul>
+                <li>Data Science</li>
+                <li>Science Informatics</li>
+                <li>Web Technologies</li>
+            </ul>
+            <h4>Courses</h4>
+            <ul>
+                <li>CSCI-2200 Foundations of Computer Science</li>
+                <li>CSCI-2300 Introduction to Algorithms</li>
+                <li>CSCI-2500 Computer Organization</li>
+            </ul>
+        </option>
+    </select>
+</div> make this a toggle as well, and add it to the previous code. also, make a new js toggle function
+
+for focus-track-info, write the html
+
+add css to make the toggle buttons look like you are supposed to press on them... add a + symbol
+
+make another toggle under class dropdown with label Rensselaer Degree Requirements (60 Credits) , h4 Math/Science Requirements (24 credits), a ul Calculus 1 - 4 credits
+Math Elective - 4 credits
+Computer Science 1 - 4 credits
+Data Structures - 4 credits
+Physical Science Elective - 4 credits
+Life Science Elective - 4 credits
+h4 Humanities, Arts and Social Science Requirements (24 credits), ul IT and Society - 4 credits
+Intro to Human Computer Interaction - 4 credits
+Humanities Elective - 4 credits
+Social Science Elective - 4 credits
+2 HASS Electives - 8 credits
+h4 Free Elective Requirement (12 credits)
+and ul 3 Free Electives - 12 credits
+
+
+write me the js for this toggle
+
+make another toggle under class dropdown with label arch and p The Arch is a unique approach to education that provides flexibility in the semester schedule, allowing students to pursue professional and personal development opportunities that prepare them to meet the multifaceted challenges of the 21st century. The Arch is a requirement of the Rensselaer curriculum.
+
+Summer Here
+During The Arch, students remain on campus for the summer after their sophomore year, taking junior-level classes, and receive focused attention from professors at this pivotal point in their academic progression. 
+
+The World Away
+Then, students leave the Troy campus for a semester during the traditional junior year—either fall or spring—to pursue their passions in the form of co-ops, internships, civic engagement, research, or international experiences. Students who pursue these opportunities during their academic career are better prepared for future professional careers and graduate school.
+
+For more information regarding the Arch, please visit https://info.rpi.edu/the-arch
+
+write me the js for the toggle
+
+write h3 ITWS Minor and p The ITWS minor requires a minimum of 16 credit hours that must be approved by the minor advisor in ITWS.
+
+
+make a dropdown class called Requirements with ul ITWS-1100 Introduction to ITWS
+ITWS/IHSS-1220 IT and Society
+ITWS-2110 Web Systems Development (CSCI 1200 Data Structures is a pre-requisite for ITWS-2110)
+ITWS-4310 Managing IT Resources1
+
+in this - can we make 4 hrefs to resources/doc1.doc, resources/doc2.doc, resources/doc3.doc, and resources/doc4.doc with names Curriculum and Concentrations 2022, Curriculum and Concentrations 2021, Curriculum and Concentrations 2020, and Curriculum and Concentrations 2019 respectively
+
+
+dont make this its own dropdown, add it to the previous dropdown
+
+make javascript for this toggle
+
+make another dropdown class with label core, p Master's students take one required course from each of the five core areas listed below to gain a breadth of IT knowledge.  Advance core options are available. and ul Database Systems
+Data Analytics
+Software Design and Engineering
+Management of Technology (Research track will not be required to take this core class.)
+Human Computer Interaction ... then make the js for this
+
+add another dropdown class to this code with label Focus Tracks, p Focus Tracks are designed to provide an in-depth experience in the application of Information Technology.  Students choose from one of twelve focus tracks and complete a minimum of 3 courses within their focus track. and ul Cognitive Computing
+Data Science and Analytics
+Database and Intelligent Systems
+Financial Engineering
+Human-Computer Interaction
+Information Dominance
+Information Security
+Information Systems Engineering
+Management Information Systems
+Networking
+Software Design and Engineering
+Web Science
+as well add the js to the existig code
+
+add another dropdown with label Professional Track to the existing code with a h4 Capstone Course and p The M.S. in IT Capstone course integrates the knowledge and professional practice of IT core and focus track courses. Topics in database systems, networking, data analytics, software design and engineering, management of technology, human computer interaction, and ethics are applied within a framework of global e-business strategy. The course utilizes an Information Technology Team Project with a real organization to practice the major concepts of the IT Degree. Team members select, develop, and present a significant technology implementation project, incorporating strategy, systems development, and business planning.... as well create the js for the toggle and add it to the exisiting code
+
+make another dropdown class with label Research Track with p The research track for the M.S. in IT allows a student to complete a one semester Master's Project or a two semester Master's Thesis. add the html and toggle js to the exisiting code
+
+make another dropdown Program Outcome with h4 Students who successfully complete this program will be able to demonstrate: and ul Core knowledge in database systems, data analytics, software design and engineering, management of technology and human-computer interaction.
+Detailed knowledge in one or more ITWS domain areas.
+Strong communication skills with colleagues, both technical and non-technical.
+A high level of professionalism in the execution of IT projects or research (Professional Track).
+Proficiency in research methods and analysis (Research Track). add the html and js to the existing code
+
+make a dropdown class labeled Admissions Requirements with h4 The following materials are required for your applicaton to be considered: and a list GPA of at least 3.0
+Resume or CV
+Undergraduate transcripts
+Undergraduate core coursework including Data Structures and Computer Science I.
+At least two letters of recommendation, three letters strongly recommended
+Personal statement
+IT Background Evaluation form 
+and another p
+The GRE exam is not required for admission and will not be considered in decision making.
+
+Significant industry experience may be used to remedy deficiencies in undergraduate core coursework.
+ add a p  
+Application Due Date for Fall 2023: January 1, 2023
+add a h4 M.S. in IT Curriculum Documents and Resources
+then make href resources/grad1.doc,  resources/grad2.doc, resources/grad3.doc, and resources/grad4.doc with labels Fall 2022, Fall 2021, June 2020, and Fall 2023 / Spring 2024 respectively
+
+make a nav bar at the top of my pages that direct to feenet.html labeled "Home", programs.html labeled "Programs", and faculty.html labeled "Faculty" add css
+
+make a basic html format for faculty.html linking to feenet.css
+
+Learn more about our featured graduate students: here, make here a link to featuredStudents.html
+
+add to this page a h1 ITWS Featured Graduate Students
+
+
+add a p Meet some of our outstanding ITWS graduate students making a difference at RPI and around the world. Click on their names to learn more about them and why they chose the MS IT program at RPI.
+
+upload image resources/student1.jpeg with caption Chirag Sahni, MS IT Spring '22
+
+upload resources/student2.jpg with caption Megha Singh Rajpoot, MS IT Fall '22, ITWS Student Leadership Graduate Representative
+
+
+Upload resources/student3.jpg with caption Devanshoo Jain, MS IT Spring '22
+
+add these all to the html page featuredstudents
+
+add sizing to these photos 
+
+make max-width 50%
+
+also center the photos
+
+add spacing between the photos so that you can differentiate with caption belongs to which picture
+
+make the background of each student a light color with curved edges and 80% width
+
+make the margin-bottom of student 50px
+
+lets do margin: 25px auto 25px and make the background color slightly darker
+
+make the caption not have a background color
+
+make     <img src = resources/banner_1.jpg> at the Top of the page  with "Internet Technology and Web Sciences" Over it
+
+make the text a custom text with no border or background color, but white text and a black background
+
+make the text a custom text with no border or background color, but white text and a black outline
+
+In a new html file, make a h2 Academic Opportunities with div Academic Opportunities, with a h3 Undergraduate Research and a h4 Real-world, hands-on research experience for undergraduate students in ITWS. make a p Student researchers play a critical role in the world-changing discovery, innovation, and breakthroughs taking place across campus.
+Working at the frontier of today's most critical areas of inquiry, Rensselaer attracts roughly $80 million in research funding each year. We strongly encourage our undergraduate students from all five schools to become part of this exciting research and to make research an integral part of their undergraduate education.
+make a h4  Research Opportunities, make a p The School of Science strongly encourages undergraduate students to take part in the Institute’s vibrant research enterprise. Several programs are in place to help students identify undergraduate research opportunities.
+
+
+make another div Academic Opportunities,  with a h3 Gamma Nu Eta 
+
+
+make another div Academic Opportunities, with a h3 Dual Majors and a h4 It is easy to complete two degrees with the flexibilty of the interdisciplinary ITWS program.
+make a p With the flexibilty of our interdiscipliany ITWS program, it is possible to obtain a dual degree within four years. A wide range of degrees can be shared with the ITWS program, but Management and Computer Science are two of the most common. Curriculums for these two programs have been developed in order to guide students with completing both degrees in 4 years.
+make 11 hrefs for dual1.doc, dual2.doc, dual3.doc, dual4.doc, dual 5.doc, dual 6.doc, dual7.doc, dual8.doc, dual9.doc, dual10.doc, and dual11.doc with labels ITWS/CSCI Fall 2021, ITWS/BSAN Fall 2021, ITWS/BGMT Fall 2021,   ITWS/BGMT Fall 2020, ITWS/CSCI Fall 2020, ITWS/BSAN Fall 2020, ITWS/BSAN Fall 2019,  ITWS/BGMT Fall 2019, ITWS/CSCI Fall 2019,  ITWS/BGMT Fall 2017, ITWS/CSCI Fall 2017
+
+make another div Academic Opportunities, with a h3 Science Ambassadors and a h4 Inspiring a younger audience to explore the role of science in society
+
+make css for the academic-oppertunities div, with a light tan background color and curved edges 
+
+<div class="academic-opportunities">
+        <h3>Dual Majors</h3>
+        <h4>It is easy to complete two degrees with the flexibility of the interdisciplinary ITWS program.</h4>
+        <p>With the flexibility of our interdisciplinary ITWS program, it is possible to obtain a dual degree within four years. A wide range of degrees can be shared with the ITWS program, but Management and Computer Science are two of the most common. Curriculums for these two programs have been developed in order to guide students with completing both degrees in 4 years.</p>
+        <h4>Download Dual Degree Information:</h4>
+        <ul>
+            <li><a href="dual1.doc">ITWS/CSCI Fall 2021</a></li>
+            <li><a href="dual2.doc">ITWS/BSAN Fall 2021</a></li>
+            <li><a href="dual3.doc">ITWS/BGMT Fall 2021</a></li>
+            <li><a href="dual4.doc">ITWS/BGMT Fall 2020</a></li>
+            <li><a href="dual5.doc">ITWS/CSCI Fall 2020</a></li>
+            <li><a href="dual6.doc">ITWS/BSAN Fall 2020</a></li>
+            <li><a href="dual7.doc">ITWS/BSAN Fall 2019</a></li>
+            <li><a href="dual8.doc">ITWS/BGMT Fall 2019</a></li>
+            <li><a href="dual9.doc">ITWS/CSCI Fall 2019</a></li>
+            <li><a href="dual10.doc">ITWS/BGMT Fall 2017</a></li>
+            <li><a href="dual11.doc">ITWS/CSCI Fall 2017</a></li>
+        </ul>
+    </div> get rid of the dots in the list
+
+    
+background-color: #f5f5dc; make it a light navy blue
+
+light grey
+
+slightly darker
+
+to science ambassadors, add a h3 Organized by: and a p Science Ambassadors is made possible by a partnership between the School of Science’s Center for Initiatives in Pre-College Education (CIPCE) and Rensselaer’s Engineering Ambassadors. add a h3 Presentations Using a new award-winning style, our SAs develop presentations that incorporate all areas of STEM as well as creative, hands-on activities. A recent presentation discussing the topic of Infectious Diseases, utilized tonic and seltzer water and a black light to simulate the spread of diseases. See more... add a h3 Contact Us with p Sponsor a group of science ambassadors, a school outreach visit, or become a professional mentor for outreach with supporting equipment.
+
+make all those h3s h4s
+
+these are the links and respective names https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/dean_breneman2.jpg?itok=fEK0pnrC, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/kennethaconnorC_0.jpg?itok=wN3eQpHE, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Faculty_headshot_400x400_0006_Duchin_square.jpg?itok=tdPIzfpU, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/hanna_crop2.jpg?itok=V1Rky4Vb, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/vanHeuveln_square.jpg?itok=fsEVYnnT, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2022-10/cheng-480.jpg?itok=uDPflqBY, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Kapila_crop.jpg?itok=kx6mpMRC, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/koushikkar_0.jpg?itok=ial3_94h, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Ted-Krueger.jpg?itok=KSL1aR-M, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/kuruzovich.jpeg?itok=8rhipIEX, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/NishthaLanger.jpg?itok=0qXbupD8, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Ismail_crop.jpg?itok=azQCbieW, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/mcdermp_0.jpg?itok=AYu5yGXZ, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/miller.jpeg?itok=LPo2QhzK, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/nierzwicki-bauer_crop2.jpg?itok=v2DiL8Mo, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/ravichandran.jpg?itok=6hF3mI-E, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/4653_55.jpg?itok=IDG8RTGj, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Siegmann_crop.jpg?itok=X30rEiMF, https://faculty.rpi.edu/modules/custom/rpifaculty/img/user.jpg, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/CW%2520portrait.JPG?itok=4Zt2HPAB, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2022-10/willemain-480.jpg?itok=IXS7uggU Curt Breneman, Kenneth Connor, Faye Duchin, Michael Hanna, Bram Van Heuveln, Cheng (Kent) Hsu, Ashwani Kapila, Koushik Kar, Ted Kruger, Jason Kuruzovich, Nishtha Langer, Malik Magdon-Ismail, Margaret McDermott, Branda Miller, Sandra Nierzwicki-Bauer, T. Ravichandran, Patricia Search, Bill Siegmann, Christopher Tozzi, Cara Wang, Thomas Willemain
+
+give me html and css that puts these photos on the left of the screen, with the name under the photo, and gives a text area on the right half of the screen
+
+he first one to follow this format should be Brian Callahan with img https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/8l13Z1CX_400x400.jpg?itok=yGeRApC6
+
+second will by Kathy Fontaine, img https://faculty.rpi.edu/sites/default/files/styles/medium/public/2023-02/fontak%40rpi.edu_Kathy_Fontaine_Square.jpg?itok=5zX4D88B add h4 Sr. Lecturer, then list with no dots : Email:  fontak@rpi.edu,  ID: 0000-0001-6762-8351, h4 About, p Dr. Kathleen (Kathy) Fontaine joined RPI in 2014, after 25 years at NASA Goddard Space Flight Center, first  as a contractor, and then as a civil servant.  She is currently a Senior Lecturer with ITWS and Program Manager for the RPI-IBM AIRC at RPI. Dr. Fontaine is teaching a new course in Ethical Informatics for ITWS which emphasizes the broader responsibilities data scientists have when handling data sets. In her prior role as Research Scientist in the Tetherless Web Constellation, she developed a graduate course in Big Data Policy as well as an Ethics module for the Capstone class, and a Research Methods seminar that she hopes to develop into a full course.
+ 
+Dr. Fontaine’s government career included both supporting the development of, and then creating policies to enable data access nationally and internationally through the Committee on Earth Observations Satellites (CEOS) Working Group on Information Systems and Services (WGISS); in the Group on Earth Observations (GEO); and in the US interagency US Group on Earth Observations (USGEO).  These relationships drove her professional and research interests in international organizations and their cultures, developing and implementing policies, and the intricacies of volunteer organizations.  Dr. Fontaine is still actively involved with GEO, serving on their Programme Board on behalf of the Earth Science Information Partners (ESIP).  Just prior to becoming joining ITWS, Dr. Fontaine served as the Managing Director for the Research Data Alliance/US, in support of research data sharing activities nationally and internationally. 
+ 
+Her professional affiliations include the American Geophysical Union (AGU), the Association for Computing Machinery (ACM) and its web science group, the ACM policy group (US Technology Policy Committee), the Institute of Electrical and Electronics Engineers (IEEE) Geoscience and Remote Sensing Society (IEEE GRSS), and the IEEE Society on Social Implications of Technology (SSIT).
+ 
+Her hobbies include singing, cooking, sewing, and looking after her rescue dogs with her husband Mark.
+
+h4 Education & Training
+p B.S., Physics with Astrophysics Option, New Mexico Institute of Mining and Technology, 1984      
+
+M.A., Science, Technology and Public Policy, The George Washington University, 2002                          
+
+Ph.D., Public Policy and Public Administration, Walden University, 2013
+
+make another for Thilanka Munasinghe, add a h4 Lecturer, a list with no dots Location: Lally 315, Email: munast@rpi.edu, h4 About with p Thilanka Munasinghe is a lecturer at Information Technology & Web Science (ITWS) at Rensselaer Polytechnic Institute (RPI) focusing on teaching areas related to Data Science, Data Analytics, and Informatics. Prior to joining RPI, Thilanka was the CodeLab instructor at West Virginia University’s LaunchLab, where he was instrumental in providing technical expertise and mentorship to student entrepreneurs of early-stage student-initiated start-ups. Thilanka has also contributed to large-scale open-source software projects such as MIT App Inventor. Thilanka received his BSc in Aerospace Engineering and MSc in Mechanical Engineering from West Virginia University and has conducted research on microgravity systems and genetic algorithms. Thilanka’s current research interests are in data-driven analytics using big data to address societal challenges in a diverse set of areas such as multi-disciplinary engineering applications, energy systems, urbanization, social networks, and health issues that impact society by building novel early warning systems and Internet of Things (IoT) applications.
+h4 Research 
+p Other Focus Areas: Data Science, Data Analytics, Informatics
+h4 Publications
+p href https://www.scopus.com/record/display.uri?eid=2-s2.0-85173036788&origin=inward&txGid=1cb6b3fa9412cdc57711886ab6b309dc with text Perceiving the Ukraine-Russia Conflict: Topic Modeling and Clustering on Twitter Data
+p href https://www.scopus.com/record/display.uri?eid=2-s2.0-85140005790&origin=inward&txGid=ecc643b4d70d3a46ebcd9e319400e98a with text Predicting Crimean-Congo Hemorrhagic Fever Outbreaks via Multivariate Time-Series Classification of Climate Data
+href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=35105395500 with text See all Scopus publications
+
+Richard Plotka, https://faculty.rpi.edu/sites/default/files/2021-12/rick_plotka2.jpg, h4 Director, ITWS ul Email:  plotkr2@rpi.edu 
+Phone: 518-276-2590 
+Linkedin:  https://www.linkedin.com/in/richardplotka/ h4 About p Areas of Instruction: Professor Plotka teaches Introduction to ITWS, ITWS Capstone, Web Systems Development and Web Science Systems Development in the Information Technology and Web Science program. In addition to his commitment to Information Technology and Web Science students, Professor Plotka has played an active role in the ITWS community by serving as a member of the IT Advisory Board from 1999-2012.
+Research Interests: Professor Plotka is pursuing the latest trends in information technology, executive management, systems architecture, applications architecture, operations research management, and project management. As he contributes to the field of business and technology management, Professor Plotka calls upon his 20 years of experience in industry. He is currently the Chief Executive Office at Appatura, a SaaS Component Content Management and Automated Publishing solutions provider.  He is actively involved in the application of Blockchain to challenges in Legal, Marketing, Music and Real Estate.
+LinkedIn
+
+Kevin Stewart, h4 Lecturer, ul gmail stewak4@rpi.edu, h4 About Dr. Kevin R. (Randy) Stewart is a Lecturer in the Division of Information Technology and Web Science, after a successful career as a research scientist and as CEO of multiple companies.
+
+After graduating from West Virginia University with a degree in chemistry, Randy began his career as a synthetic chemist working for the Eastman Kodak Company. Two years of industrial chemistry sent him off to graduate school, where he earned a Ph.D. in Chemistry from North Carolina State University, publishing on topics related to structure and bonding in organometallic chemistry. He later moved to Harvard University as a National Institutes of Health Post-Doctoral Fellow to study the chemistry and physics of surfaces.
+
+Dr. Stewart returned to industry as a Scientist at the GE Corporate Research Center, where he developed reactive chemical processes and materials for optical communications before becoming a Program Manager for External Project Developments. He launched his career as an entrepreneur after acquiring a DARPA funded technology from GE and starting a successful company to deliver optical communications components to the telecom marketplace. He later worked with multiple venture capital firms, universities, and corporations to commercialize new technologies. Prior to joining Rensselaer Polytechnic Institute, Randy was CEO of a solar energy company developing products, managing international manufacturing, and delivering solar projects to major corporate clients in North America.
+
+Dr. Stewart has been awarded 25 patents and has authored 26 peer reviewed technical publications. He has served on numerous committees for the National Science Foundation and the New York State Energy Research & Development Authority."
+
+Curt Breneman, https://faculty.rpi.edu/sites/default/files/2021-12/dean_breneman2.jpg h4 Dean of the School of Science, Professor and Director, Rensselaer Exploratory Center for Cheminformatics Research (RECCR) ul Email:  brenec@rpi.edu, Phone: 518-276-6305, Linkedin: http://rpi.edu/dept/chem/chem_faculty/profiles/breneman.html h4 About Curt Breneman was born in Santa Monica, California in 1956, and went on to earn a B.S. in Chemistry at UCLA in 1980 followed by a Ph.D. in Chemistry at UC Santa Barbara (with an emphasis on Physical Organic and Computational Chemistry) in 1987. Following two years of post-doctoral research at Yale University, Dr. Breneman joined the faculty of the Department of Chemistry at Rensselaer Polytechnic Institute (RPI) and began a program in molecular recognition and computational chemistry based on his concept of "Transferable Atom Equivalents", or TAEs, as building blocks for describing the electronic and reactive character of molecules. Dr. Breneman currently holds the rank of Full Professor in the RPI Department of Chemistry and Chemical Biology, and is the Director of the NIH RECCR Center. He later served as Head of the Department of Chemistry & Chemical Biology and now as Dean of the School of Science. The Breneman research group primarily specializes in the development of new molecular property descriptors and machine learning methods that can be applied to a diverse set of physical and biochemical problems. Of paramount interest are methods that can increase the information content of molecular descriptors, and machine learning techniques that can exploit this data for the creation of fully validated, predictive property models. Current application areas include pharmaceutical ADME prediction, virtual high-throughput screening of drug candidates, protein chromatography modeling (HIC and ion-exchange), as well as polymer property prediction.
+
+Other affililations: Information Technology and Web Science h4 Research Other Focus Areas
+Cheminformatics, Materials Informatics, Drug Discovery Software, Computational ADME/Tox, Data Analytics
+
+p Research Centers
+ul Institute for Data Exploration and Applications (IDEA)
+Center for Biotechnology and Interdisciplinary Studies (CBIS)
+Center for Materials, Devices, and Integrated Systems (CMDIS)
+Center for Computational Innovations (CCI)
+Rensselaer Exploratory Center for Cheminformatics Research (RECCR)
+h4 Publications p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=6603741676 text See all Publications 
+
+Kenneth Connor https://faculty.rpi.edu/sites/default/files/2021-12/kennethaconnorC_0.jpg h4 Professor Emertus ul Email: connor@rpi.edu 
+Website:  http://hibp.ecse.rpi.edu/~connor/ken_connor.html
+h4 About p Dr. Connor's research involves plasma physics, electromagnetics, photonics, biomedical sensors, engineering education, diversity in the engineering workforce, and technology enhanced learning. He learned problem solving from his father (who ran a gray iron foundry), his mother (a nurse) and grandparents (dairy farmers). He has had the great good fortune to always work with amazing people, most recently the members and leadership of the Inclusive Engineering Consortium (IEC) from HBCU, HSI and TCU ECE programs and the faculty, staff and students of the Lighting Enabled Systems and Applications (LESA) ERC, where he was Education Director until his retirement in 2018. He was RPI ECSE Department Head from 2001 to 2008 and served on the board of the ECE Department Heads Association (ECEDHA) from 2003 to 2008. He is a Life Fellow of the IEEE.
+
+Other affililations: Information Technology and Web Science
+h4 Research
+p Other Focus Areas: 
+engineering education, plasma science and engineering, electromagnetic theory, wave propagation, broadening participation in the engineering workforce
+h4 Publications p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=7006083534 text See all Publications
+
+Faye Duchin , https://faculty.rpi.edu/sites/default/files/2021-12/Faculty_headshot_400x400_0006_Duchin_square.jpg, h4 Professor Emeritus, Economics
+ul Email:  duchif2@rpi.edu
+Website:  http://fayeduchin.com
+h4 Publications p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=6602836146 text See all Publications
+
+Michael Hanna https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/hanna_crop2.jpg?itok=V1Rky4Vb h4 Associate Dean, Undergraduate Education
+ul Email: hannam@rpi.edu 
+Website:  http://www.rpi.edu/dept/bio/faculty/profiles/hanna.html
+h4 About
+p Prior research interests involved both bacterial and single-celled eukaryotic organisms for the study of DNA replication, development, pathogenesis, and protein engineering. Current interests are in scientific teaching methodologies, academic advising, and administration of departmental and Institute programs. Responsibilities in the biology department include Director of the Accelerated Physician/Scientist Program while responsibilities as Associate Dean in Undergraduate Education include Director of the Advising and Learning Assistance Center.
+
+Education & Training
+Ph.D. University of Illinois, Urbana
+
+Other affililations: Information Technology and Web Science
+h4 RESEARCH
+p Other Focus Areas:
+academic advising, eukaryotic organisms, scientific teaching methodologies
+h4 Publications href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=7201580304 text See all Publications
+
+Bram Van Heuveln, https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/vanHeuveln_square.jpg?itok=fsEVYnnT
+h4 Lecturer & Program Coordinator 
+ul Email: heuveb@rpi.edu
+Website: https://homepages.hass.rpi.edu/heuveb/
+h4 About
+p Dr. van Heuveln is a passionate educator who continually tries to improve the effectiveness of the many different undergraduate courses he teaches in the areas of cognitive science, logic, artificial intelligence, critical thinking, and the philosophy of mind. Dr. van Heuveln’s research is in the area of visual logic: using visual representations to perform and enhance logical reasoning. Dr. van Heuveln is the Director of the Minds and Machines Program in Cognitive Technology, which invites undergraduate students to get involved with undergraduate research on Artificial Intelligence, Cognitive Robotics, and Synthetic Characters. Dr. van Heuveln was instrumental in the creation of the recently approved undergraduate major in Cognitive Science, which he now directs. Dr. van Heuveln oversaw the creation of the new Cognitive Robotics Laboratory, which he now directs.
+
+Other affililations: Information Technology and Web Science
+h4 RESEARCH
+p Other Focus Areas:
+Cognitive Science, Artificial Intelligence, Philosophy of Mind, Logic and Reasoning, Critical Thinking, Cognitive Robotics, Situated Cognition, Educational Technology
+h4 Publications https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=6506947760
+
+Cheng (Kent) Hsu
+https://faculty.rpi.edu/sites/default/files/2022-10/cheng-480.jpg
+ul Email: hsuc@rpi.edu
+Website: http://viu.eng.rpi.edu/
+h4 About
+p Dr. Cheng Hsu is Professor of Industrial and Systems Engineering and Professor of Information Technology, Rensselaer Polytechnic Institute, Troy, NY12180-3590. He earned a Ph.D. degree from the Ohio State University in Management Sciences (with a minor in Computer Science), MS in Industrial and Systems Engineering from Ohio State University, and BS in Industrial Engineering from Tunghai University, Taiwan. He served on Rensselaer's Faculty Council, Faculty Senate, and various other academic committees at the school and institute levels (e.g., the Institute-wide BS-IT and MS-IT curricula committees). He has been a keynote speaker to a number of international meetings in Taiwan, Hong Kong, Thailand, Italy, and Canada, as well as in the US. Dr. Hsu is currently engaging in research on service science, with a focus on service design and system design. He developed a thoery of Digital Connections Scaling to help explain the dynamics of new service in the connected world. The theory recognizes population-wide connected value cocreation among persons and organizations as a transforming mode of production for Knowledge Economy, and thereby analyzes new busness designs and service system design laws. A new model accompanies the theory: Hyper-Networks, which engages the emerging network science to provide insights into the analytic nature of connected value cocreation. New system design methods aim at helping scale IS up to the populations of customers, providers, and resources; down to individual users; and transformational to cross-sectional collaboration. The theory is also suported by such results as instrumentation of the environments (using, e.g., RFID systems, wireless sensor networks), Cyber-Infrastructure-Assisted Enterprises, and the market approach to open and scalable information exchange. He is a believer of person-centered models on the Internet. In addition to the above original work on serfvice science, Dr. Hsu is also devoted to studying sustainability design for products and production systems, and alternative energy system design for micro grids at the community level. The originator of the Metadatabase and Two-Stage Entity-Relationship Models, Dr. Hsu's work have contributed to much of the research on these topics as reported in this Web site, Enterprise Integration and Modeling. He has been a principal investigator of Rensselaer's Computer-Integrated Manufacturing and Adaptive Integrated Manufacturing programs, and a number of other government- and industry-sponsored projects. The sponsors include companies such as Alcoa, Digital, GE, GM, IBM, and Samsung Electronics, and government sources such as the U.S. National Science Foundation, Army Research, New York State, and NATO. Dr. Hsu teaches Multi-disciplinary Capstone Engineering Design, Discrete Systems Simulation, Databases, e-Business engineering, and Information Systems. His publications include a number of books and edited volumes, and over a hundred scholarly papers in a number of archivaljournals and proceedings. He is a member of AIS, IEEE and ASEE. He has served and continue to serve on the editorial board for several journals and organizations, including, e.g., IEEE Transactions on Systems, Man, and Cybernetics.
+
+Other affililations: Information Technology and Web Science
+
+
+Ashwani Kapila https://faculty.rpi.edu/sites/default/files/2021-12/Kapila_crop.jpg h4 Professor ul Email:  kapila@rpi.edu
+Phone:  518-276-6894
+h4 About 
+p My research has addressed problems of practical concern arising in the general area of solid and fluid mechanics, especially chemically reactive  flows of the kind that occur during combustion and explosion processes.  Recent work has focused on the development and analysis, both theoretical and computational, of models that would accurately predict the generation and propagation of detonation waves in high-energy solid explosives.  The research is carried out in collaboration with colleagues at Rensselaer and at Los Alamos and Lawrence Livermore national laboratories. 
+ 
+ 
+
+Other affililations: Information Technology and Web Science
+h4 Research
+p Other Focus Areas:
+Applied Mathematics: Reactive and multiphase flow, nonlinear waves, perturbation methods, scientific computing, Education: Development of web-based instructional materials
+h4 Teaching
+p Current Courses:
+MATH 6500: Partial Differential Equations
+MATH 6600: Methods of Applied Mathematics
+h4 Publications p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=7005937409 text See all Publications
+
+Koushik Kar https://faculty.rpi.edu/sites/default/files/2021-12/koushikkar_0.jpg h4 Professor ul Email: koushik@ecse.rpi.edu
+h4 Research
+p Other Focus Areas
+routing and traffic management in computer networks, congestion control and fair resource allocation, ad-hoc and sensor networks
+
+Research Centers
+ul
+Center for Future Energy Systems (CFES)
+Institute for Energy, the Built Environment, and Smart Systems (EBESS)
+
+Ted Krugeger https://faculty.rpi.edu/sites/default/files/styles/medium/public/2021-12/Ted-Krueger.jpg?itok=KSL1aR-M h4 Associate Professor h4 Publications p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=23012030100 text See All Publications
+
+Jason Kuruzovich
+https://faculty.rpi.edu/sites/default/files/2021-12/kuruzovich.jpeg
+h4 Associate Professor and Academic Director, Severino Center for Technological Entrepreneurship 
+h4 About 
+p Professor Kuruzovich’s course on database management integrates the technical challenges of managing data with the business challenges of deriving value through statistical analysis, visualization, and data mining.
+Professor Kuruzovich’s research broadly examines the means through which both individuals and organizations derive value from information systems and focuses on the intersection between information systems and marketing. His research has been published in leading academic journals including the Journal of Marketing, Information Systems Research, and Organizational Behavior and Human Decision Processes.
+ 
+Professor Kuruzovich’s previous work experience includes consulting experience with numerous Fortune 500 companies and several high-technology startups.
+
+Other affililations: Information Technology and Web Science
+h4 Research
+p Other Focus Areas
+Information Systems, Electronic Commerce, Database Management, Management Information Systems, Organizational Research Methodologies
+
+Research Centers 
+ul
+Institute for Data Exploration and Applications (IDEA)
+Severino Center for Technological Entrepreneurship
+Center for Materials, Devices, and Integrated Systems (CMDIS)
+h4 Publications
+p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=20435868200 text See All Publications
+
+Nishtha Langer https://faculty.rpi.edu/sites/default/files/2021-12/NishthaLanger.jpg
+h4 Associate Professor of Business Analytics
+ul
+Location: Pitts 2208
+Email: langen@rpi.edu
+Phone: 518-276-4414
+Website: https://faculty.rpi.edu/nishtha-langer
+ID: 0000-0002-9561-7163
+h4 About 
+p Nishtha Langer is an Associate Professor of Business Analytics (with tenure) at the Lally School of Management, Rensselaer Polytechnic Institute. She also holds a joint appointment as the Associate Professor of Economics at the School of Humanities and Social Sciences at RPI. She teaches graduate and undergraduate students on aligning the firms' Information Technology (IT) strategy and business strategies for sustained competitive advantage, exploring new markets, and enabling grounded management and economic principles through the use of IT and Business Analytics.
+
+IT’s organizational and societal impact is multi-disciplinary and wide ranging. Dr. Langer is deeply influenced by the inter-disciplinary research ethic of Herb Simon in "following the problem" in analyzing the value of key IT investments and resources. Her research benefits from her rigorous academic training at Carnegie Mellon University combined with over 5 years of IT experience in India and USA. Using theory and techniques from different disciplines such as economics, operations management, marketing, analytics, and organizational behavior, she is interested in empirically analyzing how firms can use their IT capital and IT human capital most effectively. More recently, her research examines the biases in IT labor markets and the societal and business value of social media platforms such as Twitter.
+ 
+Dr. Langer's research has been forthcoming or published at top tier journals, including Management Science, Information Systems Research (ISR), MIS Quarterly, and Journal of Management Information Systems, amongst others, and widely presented and acclaimed by both academic and industry audience. Her recent publication examining gender and promotions in the IT industry has been featured on INFORMS' Resoundingly Human podcast and elsewhere. This study was awarded a Best Publication of 2020 by the Senior Scholars Consortium, Association of Information Systems at the International Conference on Information Systems, 2021. This study also features in the Responsible Research in Business and Management (RRBM) Honor Roll (2023). 
+ 
+Before joining RPI, Dr. Langer was an Assistant Professor of Information Systems at the Indian School of Business, Hyderabad. She was also a visiting faculty at the Gies College of Business, University of Illinois at Urbana-Champaign. In a prior life, she worked as a Systems Analyst at Arbella Insurance, Boston, MA and as a Systems Engineer at Tata Infotech Ltd., India (now part of Tata Consultancy Services). She holds a Bachelor in Engineering from Delhi College of Engineering, University of Delhi, Delhi and an M.S. and a Ph.D. in Management (with specialization in Information Systems) from the Tepper School of Business, Carnegie Mellon University.
+
+​
+
+Dr. Langer's Google Scholar Profile can be found here and her ORC-ID is available here.
+
+Education & Training
+Ph.D. Information Systems, Tepper School of Business, Carnegie Mellon University, USA
+M.S. Information Systems, Tepper School of Business, Carnegie Mellon University, USA
+B.E., First Class with Distinction, Delhi College of Engineering, Delhi, India
+Other affililations: Information Technology and Web Science, Economics
+
+Malik Magdon-Ismail https://faculty.rpi.edu/sites/default/files/2021-12/Ismail_crop.jpg h4 Professor ul Email:  magdon@cs.rpi.edu
+ Website: http://www.cs.rpi.edu/~magdon
+h4 About
+p Dr. Magdon-Ismail has been a Professor of Computer Science since 2000. After degrees at Yale and Caltech, Dr. Magdon-Ismail was a research scholar at Caltech before joining Rensselaer as Assistant Professor of Computer Science. His interests are in decision making from data in complex systems, including machine learning, computational finance and social and communication networks. He enjoys poker, bridge, squash, tennis and badminton. For a full bio and more details, please visit his web page.
+
+Other affililations: Information Technology and Web Science
+
+Margaret McDermott https://faculty.rpi.edu/sites/default/files/2021-12/mcdermp_0.jpg h4 Sr. Lecturer ul Email: mcderm3@rpi.edu
+h4 About
+p  Professor McDermott brings to the classroom significant industry experience in technical/business fields, having held positions in Marketing with Fairchild Space Company, as well as several years in product development at Alcatel Network Systems. Professor McDermott's research explores the measurement of organizational competencies, as well as the strategic implications of decision making in hospitals, examining firm competencies, hospital focus, and their relationship with organizational performance.
+
+Education & Training
+Ph.D. in Management, University at Albany; B.S. in Electrical Engineering, Duke University
+
+Other affililations: Information Technology and Web Science
+h4 Research
+p
+Other Focus Areas:
+Strategic Management
+
+Branda Miller https://faculty.rpi.edu/sites/default/files/2021-12/miller.jpeg h4 Professor
+ul Email: milleb@rpi.edu
+ Website: http://www.rpi.edu/~milleb/
+h4 About
+p Branda Miller is an internationally recognized media artist, and Professor of Media Arts at Rensselaer Polytechnic Institute.  Her media art works have been screened at festivals, museums and exhibitions, broadcast nationally and internationally, and used in community organizing and education. She is an Emmy award-winning editor who has worked in the media industry of L.A. and N.Y.C. 
+Miller is the recipient of many grants and awards, including National Endowment of the Arts, New York State Council for the Arts, Paul Robeson Fund, Andy Warhol Foundation, and Nathan Cummings Foundation.  She has presented her work at institutions and festivals including the Museum of Modern Art, The New Museum, the Gulbenkian Foundation, BANFF, the Getty Museum.  
+Professor Miller has developed numerous media literacy/community education projects using electronic arts production.  She is the Arts and Education Coordinator at The Sanctuary for Independent Media in North Central Troy, NY.  She is the Project Coordinating Artist for the “Found Art in North Troy” project, funded by the National Endowment for the Arts “Our Town” program, the New York State Council on the Arts, the City of Troy and the Alfred Z. Solomon Charitable Trust.  This year-long community wide public art project uses found objects and participatory action research to address themes of re-purposing, re-use and sustainability. She has developed multiple media arts and education workshops, is an artist/educator in Youth Media Sanctuary and “Be the Media” workshops, and has curated diverse exhibits in “The Underground Gallery.”
+National media production and literacy projects include Capital Region Youth Voices: A Youth Media Project, a project ofProject VoiceScape, launched by WMHT, PBS and Adobe Foundations (2011), I.R.A. (Managing Information in Rural America, Kellogg Foundation with the University of Michigan) in collaboration with the Athens Film and Video Festival (May 2000), Taos Talking Pictures Festival Teen Media Conference (April 2000), Banff Centre for the Arts (1999), N.Y. State Alliance for Arts Education with BOCES Distance Learning (1997), North American Association of Environmental Educators (1997), Cape Cod Community Television (1998, 1994), 911 Media Arts Center in Seattle (1993), and the Gulbenkian Foundation in Portugal (1989).  For four summers, she led Media Production workshops at Five College Institute for Media Literacy in Amherst (1995-1998), educating primary teachers and community organizers on theory and media production. Since the mid-eighties, Branda Miller has collaborated with several community and youth groups around the country in Empowerment Video Workshops to produce award-winning tapes, including: We Have the Force (Citizens’ Committee, 1989), talkin’ ‘bout droppin’ out!!! (the ICA/Boston Public Schools, 1989), The Birth of a Candy Bar (Henry Street Settlement, 1988), and What’s Up? (L.A. County Juvenile Detention/ Mark Taper Forum, 1987). 
+
+Other affililations: Information Technology and Web Science
+h4 Research 
+p Other Focus Areas:
+cutting edge videographer
+
+Sandra Nierzwicki-Bauer https://faculty.rpi.edu/sites/default/files/2021-12/nierzwicki-bauer_crop2.jpg h4 Associate Director of Darrin Fresh Water Institute (DFWI)
+ul  Location: MRC 306
+ Email: nierzs@rpi.edu
+ Phone: (518) 276-2696
+h4 About
+p Dr. Nierzwicki-Bauer received her Ph.D. in Microbiology from the University of New Hampshire in 1983, where her doctoral work involved the development and utilization of electron microscopy techniques to examine the ultrastructure of cyanobacteria. Dr. Nierzwicki-Bauer then pursued post-doctoral research with Dr. Robert Haselkorn at the University of Chicago, where she focused on molecular studies of free-living cyanobacteria and symbiotic cyanobacteria in the Azolla-Anabaena symbiosis. Dr. Nierzwicki-Bauer received a NIH Postdoctoral Fellowship to carry out these studies. Dr. Nierzwicki-Bauer joined the faculty of the Department of Biological Sciences at Rensselaer Polytechnic Institute as an Assistant Professor in August of 1985. During her tenure at Rensselaer, she has served as Biology Department Head, Interim Dean of Science and the Director of the Darrin Fresh Water Institute. Currently, Dr. Nierzwicki-Bauer is a Professor in the Department of Biological Sciences and Associate Director of the Darrin Fresh Water Institute.
+
+Education & Training
+Ph.D. University of New Hampshire, 1983 - Microbiology
+
+B.S. University of New Hampshire, 1979 - Microbiology
+
+Postdoctoral Research & Training
+
+Postdoctoral Fellow, University of Chicago, 1984-1985 - Molecular Biology
+
+Other affililations: Information Technology and Web Science
+
+T. Ravichandran https://faculty.rpi.edu/sites/default/files/2021-12/ravichandran.jpg h4 Irene and Robert Bozzone '55 Distinguished Chair, Professor of Information Systems, Associate Dean for Research, and Director of the Center for Supply Networks and Analytics
+ul
+ Email: ravit@rpi.edu
+ Number: 5182762035
+Website: https://expertfile.com/experts/travi.ravichandran/traviravichandran-ravichandran
+h4 About
+p Professor Ravichandran is an associated faculty member in the School of Engineering and a faculty for the IT program in the School of Science. He teaches course in the graduate and doctoral programs at Rensselaer. He periodically teaches some of these courses in top business schools in Asia and Europe and brings a global perspective to his teaching.
+
+His long term research interests focuses on digital strategies of firms and the mechanisms through which digitization is transforming firms, markets, supply networks and industries. His research has been funded by grants from the U.S. National Science Foundation and the Ministry of Education, Singapore. He has published extensively in leading scholarly journals in Information Systems (Information Systems Research, Journal of Management Information Systems, MIS Quarterly; European Journal of Information Systems, Information Technology Management), Decision Sciences (Decision Sciences; Logistics Information Systems) Strategic Management (Organization Science), Technology Management (IEEE Transaction on Engineering Management, Journal of High Technology Management Research,) as well as in leading practitioner journals (Communications of the ACM).
+
+His research has won several awards including the 1) Best Paper, IT and Healthcare Track, International Conference in Information Systems, 2019; 2) Best Information Systems Publication in 2010 (Association of Information System); 3) Best Published Paper Award, 2010 (Information Systems Research); 4) Best Paper Award, Software Technology Track (HICSS, 2010); 5) Best Paper Award Honorable Mention (IEEE Transactions on Engineering Management, 2007); 6) Best Academic Paper Award (Second Supply Chain Management Symposium, McMaster University, 2004); 7) Best Paper Award (OCIS Division, Academy of Management, 2001).
+
+He has served in editorial roles in premier academic journals: as a Senior Editor of MIS Quarterly and as a Department Editor for IEEE Transactions on Engineering Management, as an Associate Editor of both MIS Quarterly and Information Systems Research.
+
+Prior to joining Rensselaer, Dr. Ravichandran had extensive business experience having served as a Consultant to the Reliance Group, as the Assistant Director of National Productivity Council, India and as a Production Manager in Flakt AB (now Asea Brown Boweri). He has also been a successful entrepreneur; he started, built and ran an IT services firm.
+
+Education & Training
+Ph.D., Southern Illinois University, Carbondale; PG Diploma (Industrial and System Engineering) National Productivity Council, India; B.E. (Production Engineering) University of Madras, India
+
+Other affililations: Information Technology and Web Science
+LinkedIn
+
+Patricia Search https://faculty.rpi.edu/sites/default/files/2021-12/4653_55.jpg h4 Director, Center for Global Communication+Design and Professor ul
+Email:  searcp@rpi.edu
+ Number: 518-276-6470
+ Website: http://www.cm.rpi.edu/pl/people-590/?objectID=532
+h4 About
+p In her current art work and multimedia research, Patricia Search designs multimedia installations that explore the aesthetics of space, time, and action in computer interface design. “I work with digital media and create interactive installations that highlight ways to use diverse media, exploration, physical interaction, and social discourse to create immersive experiences for online communication,” Search said. “These multisensory environments create perceptual dichotomies that juxtapose realism and fantasy, logic and emotion, continuity and transition. The installations incorporate non-Western perspectives of space, time, and action inspired by indigenous cultures, resulting in innovative ways to use interaction design to define a sense of place. As a result, my research is expanding the syntax of experience design and shaping new dimensions in relational aesthetics through the integration of physical and virtual environments. In these installations, multiple viewers use the interaction with physical and virtual elements, social discourse, and memory to define the aesthetics of the experience and a sense of place.”
+
+Patricia Search has had over 40 solo exhibitions and multimedia installations of her art throughout the United States, including 11 in New York City, as well as exhibitions in Australia, Brazil, Canada, Cyprus, France, Germany and Taiwan. She has also participated in over 150 group exhibitions in the United States, Canada, Australia, France, Italy, Germany, Portugal, the Netherlands, Czech Republic, Greece, China, and Japan.
+
+She was awarded a Fellowship in Computer Art from the New York Foundation for the Arts and received a Fulbright Senior Specialists Grant to work on multimedia projects with two universities in Australia. In 2005, she received the Creative Achievement Award from the International Visual Literacy Association (IVLA), and in 2010, she was awarded the IVLA James G. Sucy Distinguished Service Award. She was President of IVLA from 2009-2010. She received the best paper award for her research from the World Conference on Educational Multimedia and Hypermedia, and she received the IVLA Editors’ Choice Award for best papers in 2003 and 2007. Her art has been published in numerous journals and three television documentaries including a PBS documentary.
+
+Patricia Search served as Co-Editor of the international Journal of Visual Literacy and was a contributing editor for the International Journal of Learning for two years. She has co-edited five books on visual literacy research. She served on the Board of Directors of the International Visual Literacy Association and the International Society for the Arts, Sciences, and Technology (ISAST).
+
+Other affililations: Information Technology and Web Science
+h4 Publications
+p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=24725507800 text See All Publications
+
+
+Bill Siegmann https://faculty.rpi.edu/sites/default/files/2021-12/Siegmann_crop.jpg h4 Research Scientist ul  Email: siegmw@rpi.edu
+h4 Publications
+p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=7005846785 text See All Publications
+
+Christopher Tozzi https://faculty.rpi.edu/modules/custom/rpifaculty/img/user.jpg
+h4 Sr. Lecturer
+ ul Email: tozzic@rpi.edu
+h4 About
+p I study the history and culture of technology. My most recent book, For Fun and Profit: A History of the Free and Open Source Software Revolution (MIT Press, 2017), explores the history of software whose source code is freely shared, and the cultural and economic impact of such software.
+
+I am also interested in "new" military history. My first book, Nationalizing France's Army: Foreign, Black and Jewish Troops in the French Military, 1715-1831 (University of Virginia Press, 2016), used military service by outsiders to France's national community as a lens for analyzing the formulation of national identity, nationality and xenophobia in Europe's first major modern democratic society.
+
+My current book project, which I am coauthoring with an industry practitioner and which is under contract with Springer, examines the trend of developer advocacy and its role in shaping the experience of software development practices.
+
+My teaching centers on the history and culture of technology via courses such as "IT and Society" and "History of Science and Technology." I also offer some courses that focus less narrowly on technology, including RPI's American history survey and a local history course that focuses on the history of RPI and Troy.
+
+In addition to my scholarly work, I write frequently on a freelance basis for a variety of media outlets on topics such as software development, open source and the IT industry. I am also an adjunct analyst with IDC, where I contribute to reports on IT industry trends, and I serve on the board of the Hudson Mohawk Industrial Gateway, which preserves and promotes the industrial history of Troy and the Capital Region.
+
+Other affililations: Information Technology and Web Science
+
+Cara Wang https://faculty.rpi.edu/sites/default/files/2021-12/CW%2520portrait.JPG h4 Professor
+ul
+ Location: JEC4032
+ Email: wangx18@rpi.edu
+ Phone: 518-276-2098
+h4 About
+p Dr. Cara Wang received her Bachelor's and Master's degrees in civil engineering from Tsinghua University and her Ph.D. in civil engineering from the University of Texas at Austin. Her research focuses primarily on data analytics in transportation system, travel and shopping behavior investigation, as well as the spatial interdependence between land use, passenger and freight transport, energy, and the environment systems. She has numerous articles published in peer-reviewed journals and conference proceedings. She was awarded the Benjamin H. Stevens Graduate Fellowship in Regional Science, Pikarsky Prize for the Outstanding Ph.D. Dissertation, and the Franz Edelman Award by INFORMS. Dr. Wang was previously the president of the Chinese Overseas Transportation Association (COTA) and a member of the TRB Committees ABJ70 (Artificial Intelligence and Advanced Computing Applications) and AT015 (Freight Transportation Planning and Logistics). Dr. Wang has served as the Principal Investigator (PI) or Co-Principal Investigator (Co-PI) of research projects funded by the National Science Foundation (NSF), the National Cooperative Highway Research Program (NCHRP), the National Cooperative Freight Research Program (NCFRP), the New York State Energy Research and Development Authority (NYSERDA), the U.S. State Department of Transportation (USDOT), and the U.S. Department of Energy (USDOE), among others.
+
+Other affililations: Information Technology and Web Science
+
+Thomas Willemain https://faculty.rpi.edu/sites/default/files/2022-10/willemain-480.jpg h4 Professor Emeritus
+ 
+ul Email: willet3@rpi.edu
+Website:  http://ise.rpi.edu/
+h4 Publications
+p href https://www.scopus.com/authid/detail.uri?partnerID=HzOxMe3b&authorId=56154865000 text See All Publications
+
