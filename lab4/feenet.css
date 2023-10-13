@@ -14,6 +14,13 @@ nav ul {
     padding-top: 10px; /* Add padding to the top of the navigation bar */
     padding-bottom: 10px; /* Add padding to the bottom of the navigation bar */
 }
+.contact-list {
+    list-style-type: none; /* Remove the list-style (dots) from the ul element */
+}
+.no-dots-list {
+    list-style-type: none; /* Remove the list-style (dots) from the ul elements with the "no-dots-list" class */
+}
+
 
 nav ul li {
     display: inline; /* Display list items as inline elements */
@@ -85,3 +92,158 @@ footer {
                 transform: translateX(-50%);
             }
         }
+
+        .dropdown label {
+            cursor: pointer;
+            padding: 10px;
+            background-color: #e1e1e1;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .dropdown label::after {
+            content: "+"; /* Plus symbol for closed buttons */
+            font-size: 20px;
+        }
+
+        .dropdown.open label::after {
+            content: "-"; /* Minus symbol for open buttons */
+        }
+
+        /* Basic styling for the navigation bar */
+nav {
+    background-color: #333; /* Background color */
+    color: #fff; /* Text color */
+    padding: 10px 0; /* Padding at the top and bottom */
+}
+
+.navbar {
+    list-style-type: none; /* Remove bullet points for the list */
+    margin: 0;
+    padding: 0;
+    text-align: center; /* Center-align the navigation links */
+}
+
+.navbar li {
+    display: inline;
+    margin-right: 20px; /* Spacing between links */
+}
+
+.navbar a {
+    text-decoration: none; /* Remove underline from links */
+    color: #fff; /* Text color for links */
+}
+
+/* Change link color on hover */
+.navbar a:hover {
+    color: #ff9900;
+}
+img {
+    max-width: 50%;
+    height: auto;
+}
+.center-images {
+    text-align: center;
+}
+.student {
+    background-color: #e0e0e0; /* Slightly darker background color */
+    border-radius: 10px; /* Curved edges */
+    width: 80%; /* 80% width */
+    margin: 25px auto; /* 25px margin on top and bottom, and centered horizontally */
+    padding: 20px; /* Add padding for spacing */
+}
+.student h2 {
+    background-color: transparent; /* No background color for caption */
+    margin: 0; /* Reset margin to eliminate any extra spacing */
+}
+
+ /* CSS style for the banner image */
+ .banner {
+    position: relative;
+    text-align: center;
+}
+
+.banner img {
+    max-width: 100%; /* Ensure the image doesn't exceed its container width */
+}
+
+/* CSS style for the text overlay */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Center the text vertically and horizontally */
+    background-color: transparent; /* No background color for text */
+    padding: 0px;
+    font-family: 'YourCustomFont', sans-serif; /* Specify your custom font here */
+    color: white; /* White text color */
+    text-shadow: -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black, 2px 2px 0 black; /* Black outline */
+    font-size: 70px;
+    width:100%;
+}
+.academic-opportunities {
+    background-color:#dddddd; /* Slightly darker grey background color */
+    border-radius: 10px; /* Curved edges */
+    padding: 20px; /* Add some padding for spacing */
+    margin-bottom: 25px; /* Add margin between the sections */
+}
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.faculty-container {
+    display: flex;
+    margin: 20px;
+}
+
+.faculty-photo {
+    width: 50%;
+    padding: 10px;
+    text-align: center;
+}
+
+.faculty-photo img {
+    max-width: 100%;
+    border: 2px solid #333;
+    border-radius: 10px;
+}
+
+.faculty-photo h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.faculty-text {
+    width: 50%;
+    padding: 10px;
+}
+
+.faculty-text h4 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.faculty-text p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.faculty-text a {
+    text-decoration: none;
+    color: #0074D9;
+}
+
+.faculty-text a:hover {
+    text-decoration: underline;
+}
+
+
