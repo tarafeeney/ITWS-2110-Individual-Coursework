@@ -1,0 +1,33 @@
+﻿1.1 Describe in your own words how the web works! In as much detail as you can, describe all the sequences of events that take place from the time a user presses Enter on the keyboard after typing in www.rpi.edu into the address bar to when the webpage is finished rendering in the browser. Specifically, tell me in great detail the two protocols we discussed in class in action. (8 points)
+
+
+When someone presses the enter button, the web searches through DNS step by step to find what they want. Essentially, DNS reads Unix directories backwards, going through the root and then the specific domain name (.com, .net, .org) until it finds the specific website you are looking for and returns this to the DNS Iterator.
+The two protocols we discussed in class are DNS and HTTP. DNS, or Domain Name System, is the directory of domain names. DNS makes all the domain names into IP (Internet Protocol) addresses. The DNS as well keeps records for subdomains, mail servers, etc. There are two types of HTTP: HTTP (Hypertext Transfer Protocol) and HTTPS (Hypertext Transfer Protocol Secure). HTTPS adds a Secure Socket Layer/Transport Layer Security, SSL or TLS, to HTTP for encryption, making the website secure.
+
+
+
+
+
+
+
+
+1.2 Explain what is meant by a Universal Interface in a REST API. (5 points)
+A Uniform interface in a Rest API is a Resourced Based API between a user and Servers, meaning that it returns the information that is requested by the user as opposed to the entire database. Through doing this, the architecture of the code is simplified. As well, it uses self-descriptive messages (that we can refer to as “discoverability ”), meaning that it includes all necessary data in the HTTP header in order to help the user understand. This leads to an issue: that the user cannot understand the contents of the API until they use it.  To mitigate this problem, “discoverability” is used. It sends messages to the user, either through status codes or in the header of the HTTP, to tell the user how to use the API correctly.
+
+
+1.3 Explain how your browser chooses which CSS rule to apply to a tag in the case where there are multiple rules that could apply. (3 points)
+CSS has a hierarchy, also referred to as CSS Specificity, that it uses when multiple tags could be applied to the same element. CSS Specificity goes as follows: inline styles, IDs, classes, and then elements. In a case where two conflicting stylings have equal specificity, the hierarchy is that the rule that appears closest to the bottom of the CSS stylesheet will be applied.
+
+
+ 
+1.4 What command would you use to change the ownership of a file or directory on a Unix machine (such as your Azure VM)? Show me a complete command invocation to make a directory named /var/www/html be owned by a user named callab5 and a group also named callab5. (4 points)
+The chown command is used to change ownership of a file/directory on a unix machine/
+ chown callab5[:callab5] /var/www/html
+
+
+
+
+Part 3 (15 points)
+Choose one of the attacks you learned about in the Google Gruyere activity and walk me through how and why that attack works, and what you can do in order to mitigate such an attack in your term project, explaining the mitigation and why it works to prevent the attack. You may use code snippets or pseudo-code to help explain things.
+Gruyere uses both black and white box hacking. To black box hack, you work through finding security bugs by looking at the application, input fields and URL parameters, trying to cause application errors. As well, you can look at the HTTP requests/responses to guess server behavior. In white-box hacking, you use the source code to identify bugs. With Gruyere being written in Python, we are looking for bugs in that coding language, however security vulnerabilities can be in any coding language.  So, to white box hack, you can simply create an account to figure out the code without even looking at the source code.
+In Gruyere we mainly learned about XSS vulnerabilities, client site manipulation, XSSI, Path Tranversal, Phishing, etcetera which basically all revolve around there being a bug in the code. This means that our main form of defense is to validate our code so that it does exactly what we want it to do. As well, there should be no instances where a user’s input can be read as code, and then implemented into your website.
