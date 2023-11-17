@@ -1,7 +1,7 @@
 <?php
  
    $severname='localhost';
-   $username='root';
+   $username='root@localhost';
    $password='lindseyandtara111!';
    $dataName='friends';
 
