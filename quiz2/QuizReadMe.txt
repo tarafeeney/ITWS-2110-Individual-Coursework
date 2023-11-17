@@ -1,0 +1,1 @@
+My dynamicallydeletes button works (kind of): when clicked the first time: it prints 1-21, then 2-21... etcetra, it just doesn't delete the previous lectures
