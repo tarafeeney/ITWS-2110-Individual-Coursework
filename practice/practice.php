@@ -1,6 +1,6 @@
 <?php
  
-   $severname='localhost';
+   $severname='feenetrpi883977.eastus.cloudapp.azure.com';
    $username='root@localhost';
    $password='lindseyandtara111!';
    $dataName='friends';
