@@ -14,10 +14,7 @@
 
 
 
-   //$itemsData = "SELECT * FROM friends";
-   //$result = $conn->query($itemsData);
-
-   //echo "<h1>  .$result.  </h1>"
+   
 
    $sql = "CREATE TABLE `mysql`.`friends` (\n"
 
@@ -28,6 +25,11 @@
     . "  `lastName` varchar(10) NOT NULL\n"
 
     . ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;ALTER TABLE `mysql`.`friends` ADD PRIMARY KEY (`id`);SET SQL_MODE=\'NO_AUTO_VALUE_ON_ZERO\';INSERT INTO `mysql`.`friends`(`id`, `firstName`, `lastName`) SELECT `id`, `firstName`, `lastName` FROM `friends`.`friends`;";
+
+    $itemsData = "SELECT * FROM friends";
+   $result = $conn->query($itemsData);
+
+   echo "<h1>  .$result.  </h1>"
 ?>
 <html lang="en">
 
