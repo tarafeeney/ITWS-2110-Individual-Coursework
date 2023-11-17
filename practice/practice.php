@@ -1,7 +1,7 @@
 <?php
  
-   $severname='feenetrpi883977.eastus.cloudapp.azure.com';
-   $username='root@localhost';
+   $severname='localhost';
+   $username='root';
    $password='lindseyandtara111!';
    $dataName='friends';
 
@@ -14,10 +14,10 @@
 
 
 
-   $itemsData = "SELECT * FROM friends";
-   $result = $conn->query($itemsData);
+   //$itemsData = "SELECT * FROM friends";
+   //$result = $conn->query($itemsData);
 
-   echo "<h1>  .$result.  </h1>"
+   //echo "<h1>  .$result.  </h1>"
 ?>
 <html lang="en">
 
