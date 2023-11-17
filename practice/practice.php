@@ -1,7 +1,7 @@
 <?php
-/* 
-   $severname='http://feenetrpi883977.eastus.cloudapp.azure.com/itws2110feenet/phpmyadmin/';
-   $username='root';
+ 
+   $severname='localhost';
+   $username='root@localhost';
    $password='lindseyandtara111!';
    $dataName='friends';
 
@@ -10,7 +10,7 @@
    if ($conn->connect_error){
       die("connection failed: ", $conn->connect_error);
    }
-   */
+   
 
 
 
