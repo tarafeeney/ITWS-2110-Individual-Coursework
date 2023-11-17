@@ -1,6 +1,6 @@
 <?php
    $severname='localhost';
-   $username='root@localhost';
+   $username='root';
    $password='lindseyandtara111!';
    $dataName='friends';
 
