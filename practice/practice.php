@@ -5,12 +5,12 @@
    $dataName='friends';
 
    $conn = new mysqli($severname, $username, $password, $dataName);
-/*
+
    if ($conn->connect_error){
       die("connection failed: ", $conn->connect_error);
    }
    
-
+/*
 
 
    
