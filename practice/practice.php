@@ -1,5 +1,5 @@
 <?php
-   $severname='http://feenetrpi883977.eastus.cloudapp.azure.com';
+   $severname='http://feenetrpi883977.eastus.cloudapp.azure.com/itws2110feenet/phpmyadmin/';
    $username='root';
    $password='lindseyandtara111!';
    $dataName='friends';
