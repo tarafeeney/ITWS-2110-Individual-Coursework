@@ -1,14 +1,15 @@
 <?php
-   $severname='localhost';
+   $servername='localhost';
    $username='root';
    $password='lindseyandtara111!';
    $dataName='friends';
 
-   $conn = new mysqli($severname, $username, $password, $dataName);
-
+   $conn = new mysqli($servername, $username, $password, $dataName);
+/*
    if ($conn->connect_error){
       die("connection failed: ", $conn->connect_error);
    }
+   */
    
 /*
 
@@ -26,9 +27,11 @@
     . ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;ALTER TABLE `mysql`.`friends` ADD PRIMARY KEY (`id`);SET SQL_MODE=\'NO_AUTO_VALUE_ON_ZERO\';INSERT INTO `mysql`.`friends`(`id`, `firstName`, `lastName`) SELECT `id`, `firstName`, `lastName` FROM `friends`.`friends`;";
 
     
+    */
    $itemsData = "SELECT * FROM friends";
    $result = $conn->query($itemsData);
 
+   /*
    echo "<h1>  .$result[0].  </h1>"
 
    while ($row = $result->fetch_assoc()) {
