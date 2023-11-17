@@ -27,7 +27,7 @@
 
 <body>
 
-   <h1>Tara Feeney: Lab 3</h1>
+   <h1>Tara Feeney: Lab 3</h1> 
 
 </body>
 </html>
