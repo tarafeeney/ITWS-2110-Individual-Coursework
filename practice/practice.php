@@ -1,5 +1,5 @@
 <?php
- 
+ /* 
    $severname='localhost';
    $username='root@localhost';
    $password='lindseyandtara111!';
@@ -10,7 +10,7 @@
    if ($conn->connect_error){
       die("connection failed: ", $conn->connect_error);
    }
-   
+   */
 
 
 
